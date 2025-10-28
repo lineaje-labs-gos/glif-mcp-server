@@ -1,10 +1,19 @@
 {
   "name": "@glifxyz/glif-mcp-server",
-  "version": "0.9.9",
+  "version": "0.9.9-lineaje-01",
   "description": "Run AI magic workflows from glif.app",
   "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
   "author": "glifxyz",
-  "repository": "github:glifxyz/glif-mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lineaje-labs-gos/glif-mcp-server"
+  },
   "type": "module",
   "bin": "./build/index.js",
   "publishConfig": {
